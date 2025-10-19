@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/modern_keyboard_background"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/margin_bottom_sona_keyboard">
+
+    <!-- Authentication Required Message -->
+    <LinearLayout
+        android:id="@+id/llAuthRequired"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/margin_16"
+        android:background="@drawable/auth_required_background"
+        android:layout_marginBottom="@dimen/margin_10"
+        android:visibility="gone">
+        
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/auth_required_message"
+            android:textColor="@color/auth_required_text"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:fontFamily="@font/inter_medium" />
+            
+    </LinearLayout>
+
+    <!-- First Row - Action Icons (TONE & PERSONA) -->
+    <TextView
+        android:id="@+id/tvQuickTasks"
+        style="@style/TypographyQuickTasks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_10"
+        android:text="@string/quick_tasks" />
+
+    <!-- Second Row - Tone Suggestions -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvToneChips"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/margin_10"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:itemCount="5"
+        tools:listitem="@layout/item_tone_chip"
+        tools:orientation="horizontal" />
+
+    <!-- Third Row - Persona Suggestions -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPersonaChips"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/margin_26"
+        android:scrollbars="none"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:itemCount="3"
+        tools:listitem="@layout/item_persona_chip"
+        tools:orientation="horizontal" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guidelineStart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.1" />
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guidelineEnd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.9" />
+
+        <HorizontalScrollView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:fillViewport="true"
+            android:scrollbars="none"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/guidelineEnd"
+            app:layout_constraintStart_toStartOf="@id/guidelineStart"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:id="@+id/llQuickTasks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <include
+                    android:id="@+id/btnFormatting"
+                    layout="@layout/sona_formatting_button"
+                    android:visibility="gone" />
+
+                <include
+                    android:id="@+id/btnTranslate"
+                    layout="@layout/sona_translate_button"
+                    android:visibility="gone" />
+
+                <include
+                    android:id="@+id/btnUndo"
+                    layout="@layout/sona_undo_button" />
+
+                <include
+                    android:id="@+id/btnRegenerated"
+                    layout="@layout/sona_regenerated_button" />
+
+                <include
+                    android:id="@+id/btnRedo"
+                    layout="@layout/sona_redo_button" />
+
+                <include
+                    android:id="@+id/btnCopy"
+                    layout="@layout/sona_copy_button"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</LinearLayout>

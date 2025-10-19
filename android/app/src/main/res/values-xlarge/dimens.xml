@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Responsive Keyboard dimensions for extra large screens -->
+    <dimen name="key_margin">5dp</dimen>
+    <dimen name="keyboard_padding">8dp</dimen>
+    <dimen name="keyboard_horizontal_gap">5dp</dimen>
+    <dimen name="keyboard_vertical_gap">5dp</dimen>
+    <dimen name="black_circle_size">32dp</dimen>
+</resources>

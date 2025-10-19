@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Active state - when text is not empty -->
+    <item android:state_activated="true" android:drawable="@drawable/ic_translate" />
+    
+    <!-- Inactive state - when text is empty (default) -->
+    <item android:drawable="@drawable/ic_translate_inactive" />
+</selector>

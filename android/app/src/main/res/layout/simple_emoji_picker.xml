@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#1A1A1A"
+    android:padding="8dp">
+
+    <!-- Top Bar with ABC Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <!-- ABC Button -->
+        <Button
+            android:id="@+id/btn_abc"
+            android:layout_width="60dp"
+            android:layout_height="36dp"
+            android:background="@drawable/abc_button_background"
+            android:text="ABC"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/btn_back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/abc_button_background"
+            android:text="X"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:gravity="center" />
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Emoji Picker"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+    <!-- Category Tabs -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="8dp">
+
+        <!-- Recents -->
+        <Button
+            android:id="@+id/category_recents"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/emoji_button_background"
+            android:text="⏰"
+            android:textSize="16sp"
+            android:gravity="center" />
+
+        <!-- Smileys -->
+        <Button
+            android:id="@+id/category_smileys"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/emoji_button_background"
+            android:text="😊"
+            android:textSize="16sp"
+            android:gravity="center" />
+
+        <!-- People -->
+        <Button
+            android:id="@+id/category_people"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/emoji_button_background"
+            android:text="👋"
+            android:textSize="16sp"
+            android:gravity="center" />
+
+        <!-- Nature -->
+        <Button
+            android:id="@+id/category_nature"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/emoji_button_background"
+            android:text="🌸"
+            android:textSize="16sp"
+            android:gravity="center" />
+
+        <!-- Food -->
+        <Button
+            android:id="@+id/category_food"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/emoji_button_background"
+            android:text="🍕"
+            android:textSize="16sp"
+            android:gravity="center" />
+
+        <!-- Symbols -->
+        <Button
+            android:id="@+id/category_symbols"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/emoji_button_background"
+            android:text="💕"
+            android:textSize="16sp"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+    <!-- Emoji Grid -->
+    <GridLayout
+        android:id="@+id/emoji_grid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="8"
+        android:rowCount="3" />
+
+</LinearLayout>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="@dimen/key_height"
+    android:layout_weight="1"
+    android:layout_margin="@dimen/key_margin"
+    android:background="@drawable/modern_key_light_background"
+    android:clickable="true"
+    android:focusable="true"
+    android:stateListAnimator="@null"
+    android:tag="0">
+
+    <!-- Primary character (letter) - centered -->
+    <TextView
+        android:id="@+id/primary_char"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="q"
+        android:textColor="@color/gboard_key_text_color"
+        android:textSize="@dimen/key_text_size"
+        android:fontFamily="sans-serif"
+        android:gravity="center"
+        android:padding="0dp"
+        android:minWidth="0dp"
+        android:minHeight="0dp" />
+
+    <!-- Secondary character (number) - top-right corner -->
+    <TextView
+        android:id="@+id/secondary_char"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="6dp"
+        android:text="1"
+        android:textColor="@color/gboard_sub_key_text_color"
+        android:textSize="@dimen/key_text_size_tiny"
+        android:fontFamily="sans-serif"
+        android:gravity="center"
+        android:padding="0dp"
+        android:minWidth="0dp"
+        android:minHeight="0dp" />
+
+</FrameLayout>

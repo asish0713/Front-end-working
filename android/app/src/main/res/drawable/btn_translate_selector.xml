@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Loading state - when button is processing -->
+    <item android:state_selected="true" android:drawable="@drawable/ic_loading" />
+    
+    <!-- Active state - when button is clicked/active -->
+    <item android:state_activated="true" android:drawable="@drawable/ic_translate" />
+    
+    <!-- Inactive state - when text is empty (default) -->
+    <item android:drawable="@drawable/ic_translate_inactive" />
+</selector>

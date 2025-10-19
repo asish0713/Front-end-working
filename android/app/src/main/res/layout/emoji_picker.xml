@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#2C2C2C"
+    android:padding="8dp">
+
+    <!-- Emoji Grid -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="8"
+        android:rowCount="3"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="true">
+
+        <!-- Row 1: Smileys -->
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="😊"
+            android:textSize="20sp"
+            android:tag="emoji_smile"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="😂"
+            android:textSize="20sp"
+            android:tag="emoji_laugh"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="😍"
+            android:textSize="20sp"
+            android:tag="emoji_heart_eyes"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="🥰"
+            android:textSize="20sp"
+            android:tag="emoji_smiling_face"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="😎"
+            android:textSize="20sp"
+            android:tag="emoji_cool"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="🤔"
+            android:textSize="20sp"
+            android:tag="emoji_thinking"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="😢"
+            android:textSize="20sp"
+            android:tag="emoji_cry"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="😡"
+            android:textSize="20sp"
+            android:tag="emoji_angry"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <!-- Row 2: Gestures & Objects -->
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="👍"
+            android:textSize="20sp"
+            android:tag="emoji_thumbs_up"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="👎"
+            android:textSize="20sp"
+            android:tag="emoji_thumbs_down"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="❤️"
+            android:textSize="20sp"
+            android:tag="emoji_heart"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="🔥"
+            android:textSize="20sp"
+            android:tag="emoji_fire"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="🎉"
+            android:textSize="20sp"
+            android:tag="emoji_party"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="💯"
+            android:textSize="20sp"
+            android:tag="emoji_100"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="✨"
+            android:textSize="20sp"
+            android:tag="emoji_sparkles"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="🚀"
+            android:textSize="20sp"
+            android:tag="emoji_rocket"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <!-- Row 3: More Popular Emojis -->
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="👋"
+            android:textSize="20sp"
+            android:tag="emoji_wave"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="🙏"
+            android:textSize="20sp"
+            android:tag="emoji_pray"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="💪"
+            android:textSize="20sp"
+            android:tag="emoji_muscle"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="🎯"
+            android:textSize="20sp"
+            android:tag="emoji_target"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="💡"
+            android:textSize="20sp"
+            android:tag="emoji_lightbulb"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="⚡"
+            android:textSize="20sp"
+            android:tag="emoji_lightning"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="🌟"
+            android:textSize="20sp"
+            android:tag="emoji_star"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_columnWeight="1"
+            android:background="@drawable/emoji_button_background"
+            android:text="🌈"
+            android:textSize="20sp"
+            android:tag="emoji_rainbow"
+            android:clickable="true"
+            android:focusable="true"
+            android:stateListAnimator="@null" />
+
+    </GridLayout>
+
+</LinearLayout>

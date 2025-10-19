@@ -1,0 +1,7 @@
+arb-dir: lib/core/presentation/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+output-class: L10n
+enable: true
+use-deferred-loading: true
+main-locale: en

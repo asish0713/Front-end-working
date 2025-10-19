@@ -1,0 +1,19 @@
+include: package:very_good_analysis/analysis_options.yaml
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+  errors:
+    invalid_annotation_target: ignore
+    mixin_inherits_from_not_object: ignore
+  language:
+    strict-inference: false
+linter:
+  rules:
+    public_member_api_docs: false
+    lines_longer_than_80_chars: false
+    library_private_types_in_public_api: false
+    depend_on_referenced_packages: false
+    avoid_dynamic_calls: false
+    cast_nullable_to_non_nullable: false
+

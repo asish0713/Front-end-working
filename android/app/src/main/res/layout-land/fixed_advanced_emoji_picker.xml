@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/EmojiPickerContainerLandscape">
+
+    <!-- Top Bar with Search and ABC Button - More Compact -->
+    <LinearLayout
+        style="@style/EmojiPickerTopBarLandscape">
+
+        <!-- ABC Button -->
+        <Button
+            android:id="@+id/btn_abc"
+            style="@style/EmojiPickerAbcButtonLandscape" />
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/btn_back"
+            style="@style/EmojiPickerBackButtonLandscape" />
+
+        <!-- Search Bar -->
+        <EditText
+            android:id="@+id/search_emoji"
+            style="@style/EmojiPickerSearchBarLandscape" />
+
+    </LinearLayout>
+
+    <!-- Category Tabs - More Compact -->
+    <LinearLayout
+        style="@style/EmojiPickerCategoryTabsLandscape">
+
+        <!-- Recents -->
+        <LinearLayout
+            android:id="@+id/category_recents"
+            style="@style/EmojiPickerCategoryTabLandscape">
+
+            <TextView
+                style="@style/EmojiPickerCategoryIconLandscape"
+                android:text="⏰"
+                android:textColor="#FF6B9D" />
+
+            <TextView
+                style="@style/EmojiPickerCategoryLabelLandscape"
+                android:text="Recent" />
+
+        </LinearLayout>
+
+        <!-- Smileys -->
+        <LinearLayout
+            android:id="@+id/category_smileys"
+            style="@style/EmojiPickerCategoryTabLandscape">
+
+            <TextView
+                style="@style/EmojiPickerCategoryIconLandscape"
+                android:text="😊" />
+
+            <TextView
+                style="@style/EmojiPickerCategoryLabelLandscape"
+                android:text="Smileys" />
+
+        </LinearLayout>
+
+        <!-- People -->
+        <LinearLayout
+            android:id="@+id/category_people"
+            style="@style/EmojiPickerCategoryTabLandscape">
+
+            <TextView
+                style="@style/EmojiPickerCategoryIconLandscape"
+                android:text="👋" />
+
+            <TextView
+                style="@style/EmojiPickerCategoryLabelLandscape"
+                android:text="People" />
+
+        </LinearLayout>
+
+        <!-- Nature -->
+        <LinearLayout
+            android:id="@+id/category_nature"
+            style="@style/EmojiPickerCategoryTabLandscape">
+
+            <TextView
+                style="@style/EmojiPickerCategoryIconLandscape"
+                android:text="🌸" />
+
+            <TextView
+                style="@style/EmojiPickerCategoryLabelLandscape"
+                android:text="Nature" />
+
+        </LinearLayout>
+
+        <!-- Food -->
+        <LinearLayout
+            android:id="@+id/category_food"
+            style="@style/EmojiPickerCategoryTabLandscape">
+
+            <TextView
+                style="@style/EmojiPickerCategoryIconLandscape"
+                android:text="🍕" />
+
+            <TextView
+                style="@style/EmojiPickerCategoryLabelLandscape"
+                android:text="Food" />
+
+        </LinearLayout>
+
+        <!-- Activities -->
+        <LinearLayout
+            android:id="@+id/category_activities"
+            style="@style/EmojiPickerCategoryTabLandscape">
+
+            <TextView
+                style="@style/EmojiPickerCategoryIconLandscape"
+                android:text="⚽" />
+
+            <TextView
+                style="@style/EmojiPickerCategoryLabelLandscape"
+                android:text="Sports" />
+
+        </LinearLayout>
+
+        <!-- Objects -->
+        <LinearLayout
+            android:id="@+id/category_objects"
+            style="@style/EmojiPickerCategoryTabLandscape">
+
+            <TextView
+                style="@style/EmojiPickerCategoryIconLandscape"
+                android:text="💡" />
+
+            <TextView
+                style="@style/EmojiPickerCategoryLabelLandscape"
+                android:text="Objects" />
+
+        </LinearLayout>
+
+        <!-- Symbols -->
+        <LinearLayout
+            android:id="@+id/category_symbols"
+            style="@style/EmojiPickerCategoryTabLandscape">
+
+            <TextView
+                style="@style/EmojiPickerCategoryIconLandscape"
+                android:text="💕" />
+
+            <TextView
+                style="@style/EmojiPickerCategoryLabelLandscape"
+                android:text="Symbols" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Emoji Display Container - Much Smaller in Landscape -->
+    <FrameLayout
+        style="@style/EmojiPickerDisplayContainerLandscape">
+
+        <!-- Recent Emojis -->
+        <LinearLayout
+            android:id="@+id/recent_emojis_container"
+            style="@style/EmojiPickerEmojiContainerLandscape"
+            android:visibility="visible">
+
+            <TextView
+                style="@style/EmojiPickerContainerTitleLandscape"
+                android:text="Recent Emojis" />
+
+            <ScrollView
+                style="@style/EmojiPickerScrollView">
+
+                <GridLayout
+                    android:id="@+id/recent_emojis_grid"
+                    style="@style/EmojiPickerGridLayoutLandscape" />
+
+            </ScrollView>
+
+        </LinearLayout>
+
+        <!-- Category Emojis -->
+        <LinearLayout
+            android:id="@+id/category_emojis_container"
+            style="@style/EmojiPickerEmojiContainerLandscape"
+            android:visibility="gone">
+
+            <ScrollView
+                style="@style/EmojiPickerScrollView">
+
+                <GridLayout
+                    android:id="@+id/category_emojis_grid"
+                    style="@style/EmojiPickerCategoryGridLayoutLandscape" />
+
+            </ScrollView>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</LinearLayout>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Typography Styles for Sona Keyboard -->
+    
+    <!-- Body Typography Style - Regular weight -->
+    <style name="TypographyBody" parent="Widget.AppCompat.TextView">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:lineSpacingMultiplier">1.0</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAlignment">center</item>
+    </style>
+    
+    <!-- Body Typography Style - Medium weight -->
+    <style name="TypographyBodyMedium" parent="TypographyBody">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    
+    <!-- Body Typography Style - Semi Bold weight -->
+    <style name="TypographyBodySemiBold" parent="TypographyBody">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">10.5sp</item>
+        <item name="android:letterSpacing">0.15</item>
+    </style>
+    
+    <!-- Body Typography Style - Bold weight -->
+    <style name="TypographyBodyBold" parent="TypographyBody">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    
+    <!-- Small Typography Style - Regular weight -->
+    <style name="TypographySmall" parent="TypographyBody">
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    
+    <!-- Small Typography Style - Medium weight -->
+    <style name="TypographySmallMedium" parent="TypographySmall">
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+    
+    <!-- Small Typography Style - Semi Bold weight -->
+    <style name="TypographySmallSemiBold" parent="TypographySmall">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+    </style>
+    
+    <!-- Quick Tasks Typography Style - Semi Bold weight -->
+    <style name="TypographyQuickTasks" parent="TypographyBody">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">@dimen/sona_keyboard_quick_tasks</item>
+        <item name="android:textColor">@color/sona_keyboard_title_color</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAlignment">center</item>
+    </style>
+    
+    <!-- Button Typography Style - Medium weight for suggestion chips -->
+    <style name="TypographyButtonSmall" parent="Widget.AppCompat.Button">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineSpacingMultiplier">1.0</item>
+        <item name="android:letterSpacing">0.0</item>
+    </style>
+    
+    <!-- Button Typography Style - Regular weight for persona chips -->
+    <style name="TypographyButtonRegular" parent="Widget.AppCompat.Button">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:lineSpacingMultiplier">1.0</item>
+        <item name="android:letterSpacing">0.0</item>
+    </style>
+</resources>
